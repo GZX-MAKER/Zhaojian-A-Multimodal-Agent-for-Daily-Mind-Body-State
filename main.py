@@ -40,7 +40,7 @@ app.add_middleware(
 app.include_router(login.router)
 app.include_router(user.router)
 app.include_router(record.router)
-app.include_router(record.warning_router)
+app.include_router(record.router)
 app.include_router(wearable.router)
 app.include_router(action.router)
 app.include_router(support.router)
